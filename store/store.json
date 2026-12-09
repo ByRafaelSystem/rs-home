@@ -1,0 +1,22 @@
+{
+  "apps": [
+    {"id": "rshome", "name": "RS Home", "pkg": "com.lite.tvhome", "repo": "ByRafaelSystem/rs-home",
+     "asset": "RSHome_By_Rafael_System.apk", "banner": "rshome.png", "system": true,
+     "desc": "El launcher. Sus actualizaciones llegan por esta tienda."},
+    {"id": "futboltotal", "name": "Fútbol Total", "pkg": "com.byrafael.streamapp", "repo": "ByRafaelSystem/futboltotal",
+     "asset": "FutbolTotal.apk", "banner": "futboltotal.png",
+     "desc": "Fútbol y canales en vivo para Android TV y TV Box."},
+    {"id": "disney", "name": "Disney+", "pkg": "com.disney.disneyplut", "repo": "ByRafaelSystem/disneytv", "tag": "tv1",
+     "asset": "Disney+tv1_By_Rafael_Sistem.apk", "banner": "disney.png",
+     "desc": "Disney+ para Android TV y TV Box · by rafael_system."},
+    {"id": "hbomax", "name": "HBO Max", "pkg": "com.wbd.stream", "repo": "ByRafaelSystem/hbomaxtv",
+     "asset": "HBOMax+TV_by_rafael_system.apk", "banner": "hbomax.png",
+     "desc": "HBO Max para Android TV y TV Box · by rafael_system."},
+    {"id": "paramount", "name": "Paramount+", "pkg": "com.cbs.cb", "repo": "ByRafaelSystem/paramountv",
+     "asset": "Paramount+TV_by_rafael_system.apk", "banner": "paramount.png",
+     "desc": "Paramount+ para Android TV y TV Box · by rafael_system."},
+    {"id": "crunchyroll", "name": "Crunchyroll", "pkg": "com.crunchyroll.crunchyroid", "repo": "ByRafaelSystem/crunchyrolltv",
+     "asset": "Crunchyroll+TV_by_rafael_system.apk", "banner": "crunchyroll.png",
+     "desc": "Crunchyroll para Android TV y TV Box · by rafael_system."}
+  ]
+}
