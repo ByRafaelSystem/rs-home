@@ -150,7 +150,7 @@
     },
     {
       "id": "pia",
-      "name": "PIA VPN",
+      "name": "PIA VPN Mod",
       "pkg": "com.privateinternetaccess.android",
       "repo": "ByRafaelSystem/pia-vpn-tv",
       "tag": "mod",
