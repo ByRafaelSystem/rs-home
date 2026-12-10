@@ -132,6 +132,23 @@
       "cat": "Gratis"
     },
     {
+      "id": "youtube",
+      "name": "YouTube",
+      "pkg": "com.google.android.youtube.tv",
+      "repo": "ByRafaelSystem/rs-apps",
+      "tag": "youtube",
+      "asset": "YouTube.apk",
+      "url": "https://github.com/ByRafaelSystem/rs-apps/releases/download/youtube/YouTube.apk",
+      "vc": 20208320,
+      "ver": "2.02.08",
+      "size": 19493114,
+      "digest": "sha256:e7922fd93f394e9946e3ee6133a8f17c785943f9ab3941f54c2a0d4eeb6a42c3",
+      "banner": "youtube.png",
+      "desc": "YouTube para Android TV y TV Box.",
+      "by": "by Google",
+      "cat": "Gratis"
+    },
+    {
       "id": "novax",
       "name": "IPTV NOVAX",
       "pkg": "com.byrafael.iptv",
