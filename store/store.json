@@ -183,6 +183,22 @@
    "cat": "Gratis"
   },
   {
+   "id": "vpnsuper",
+   "name": "VPN Super",
+   "pkg": "com.free.vpn.super.hotspot.open",
+   "repo": "ByRafaelSystem/rs-apps",
+   "tag": "vpnsuper",
+   "asset": "VPNSuper.apk",
+   "url": "https://github.com/ByRafaelSystem/rs-apps/releases/download/vpnsuper/VPNSuper.apk",
+   "vc": 23401,
+   "ver": "2.34.1",
+   "size": 82557523,
+   "digest": "sha256:70a2562cff96fedaec3212f4a602142033a862112b187879394c14df135181cc",
+   "banner": "vpnsuper.png",
+   "desc": "VPN gratis para Android TV y TV Box. Entra directo, sin cuenta.",
+   "cat": "Gratis"
+  },
+  {
    "id": "novax",
    "name": "IPTV NOVAX",
    "pkg": "com.byrafael.iptv",
