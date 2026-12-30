@@ -86,13 +86,13 @@
       "name": "Fútbol Total",
       "pkg": "com.byrafael.streamapp",
       "repo": "ByRafaelSystem/futboltotal",
-      "tag": "v6.4",
+      "tag": "v6.6",
       "asset": "FutbolTotal.apk",
-      "url": "https://github.com/ByRafaelSystem/futboltotal/releases/download/v6.4/FutbolTotal.apk",
-      "vc": 54,
-      "ver": "6.4",
-      "size": 13178475,
-      "digest": "sha256:0f5c93c347a47a7b211880b296a0831bc0ef6e200cd47f04bd052bae60c4e83b",
+      "url": "https://github.com/ByRafaelSystem/futboltotal/releases/download/v6.6/FutbolTotal.apk",
+      "vc": 56,
+      "ver": "6.6",
+      "size": 13186825,
+      "digest": "sha256:771a0eea316376f90a376685b801ebbe75b78bee69e089a5a201af324a087d24",
       "banner": "futboltotal.png",
       "desc": "Fútbol y canales en vivo para Android TV y TV Box.",
       "cat": "Gratis"
@@ -198,3 +198,4 @@
     }
   ]
 }
+
